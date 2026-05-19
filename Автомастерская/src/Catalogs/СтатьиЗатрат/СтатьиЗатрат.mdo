@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03f7d372-339d-4669-9144-11eca0205551">
+  <producedTypes>
+    <objectType typeId="c9f6e012-ca1c-4de3-8e73-4184b192be25" valueTypeId="a8ea73d1-af82-4612-bd66-7968e2049141"/>
+    <refType typeId="169e9904-d9c7-4c44-a4e9-616df4305772" valueTypeId="5e140042-794a-4c6a-84e3-d849f2f60135"/>
+    <selectionType typeId="3a598bf7-54f1-4cf6-b5f4-7cae318435a3" valueTypeId="08a38fab-45dc-435d-930d-472b82f444d0"/>
+    <listType typeId="d09ca93a-fb1e-4587-a13b-1d314c30611d" valueTypeId="4bd5b370-b88a-4c7c-ab66-49c4cc3dbcde"/>
+    <managerType typeId="a5ab9d8d-1785-46c9-92bf-276a69ff430a" valueTypeId="e739d943-fd8a-47da-88d4-c60a7acb09f4"/>
+  </producedTypes>
+  <name>СтатьиЗатрат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи затрат</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатьиЗатрат.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.СтатьиЗатрат.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Статья затрат</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="86db9cfb-eb67-43a9-8433-9889a7ebbec1">
+      <name>Зарплата</name>
+      <description>Зарплата</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="463c669a-dd5f-4588-8ecc-0bf637211696">
+      <name>Материалы</name>
+      <description>Материалы</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

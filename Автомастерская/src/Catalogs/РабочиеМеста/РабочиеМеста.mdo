@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f896150e-3a57-4bfd-98d3-023adad8f498">
+  <producedTypes>
+    <objectType typeId="7aad3555-c3c9-461d-bbf7-eb8da8636a0f" valueTypeId="e5114b70-cd2b-4a4c-8341-132ddde9e4a9"/>
+    <refType typeId="74749616-b963-45d0-bc31-b284e136d1ba" valueTypeId="95d6bab5-5d25-4399-b8a8-67adb920ac44"/>
+    <selectionType typeId="0598f9f8-bb7b-4cd1-9aba-4a3d18c3cc0e" valueTypeId="3be0cd14-efca-40f0-80d2-bc4df2258c0d"/>
+    <listType typeId="e2b5318b-ec85-49c8-a29e-0ae37428f518" valueTypeId="9b5083eb-ec48-4dc5-9fc8-f731a22494dd"/>
+    <managerType typeId="b61ca9bf-2461-4448-9cf2-b196f6554d35" valueTypeId="c03e7245-d808-4178-9bb5-09a2b9c703d6"/>
+  </producedTypes>
+  <name>РабочиеМеста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочие места</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.РабочиеМеста.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.РабочиеМеста.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Рабочее место</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

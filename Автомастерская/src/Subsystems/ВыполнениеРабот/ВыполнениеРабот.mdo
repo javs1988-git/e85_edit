@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5ab06b3d-3908-4fb7-941b-96ddad9022f8">
+  <name>ВыполнениеРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполнение работ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Клиенты</content>
+  <content>Catalog.Работы</content>
+  <content>Catalog.РабочиеМеста</content>
+  <content>Catalog.Автомобили</content>
+  <content>InformationRegister.ВыполненныеРаботы</content>
+  <content>Document.ВыполнениеРабот</content>
+</mdclass:Subsystem>

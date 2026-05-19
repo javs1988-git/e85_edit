@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16320255-f344-466b-b218-bfedd76a94d9">
+  <producedTypes>
+    <selectionType typeId="17d8fb38-4333-441a-a291-9c54cc1576de" valueTypeId="6edeed55-0e88-4a7f-b5c1-86272999d0cf"/>
+    <listType typeId="3ab7aea8-cbc0-42f8-b743-0a1471a66471" valueTypeId="abf49967-ce2d-40c2-b8d5-e107297657cb"/>
+    <managerType typeId="39846ada-4e62-4014-9c5b-0df49d70e121" valueTypeId="120aec1c-9a81-4f89-a180-e790b7ed61b6"/>
+    <recordSetType typeId="49654a42-8fbe-4f5a-8655-a7e23426945f" valueTypeId="e8d28a7d-9c3a-4f51-a59c-ef0356071344"/>
+    <recordKeyType typeId="9c47eda0-f1ec-427e-bac2-9b6eaa709f00" valueTypeId="3dcdf51a-0be0-49bd-8d62-6b3ab812c845"/>
+    <recordType typeId="25bd48e1-99b3-4f4c-b97b-8d6828facc76" valueTypeId="84c5491a-e66a-4a83-8183-cb715875cb88"/>
+    <recordManagerType typeId="152fe1e4-d9f2-4f6a-b4fa-1cf44543aa5e" valueTypeId="12c043c0-eb57-4497-824a-899f4cd85656"/>
+  </producedTypes>
+  <name>ВыполненныеРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполненные работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="4e18d420-3980-4fd2-9edd-1748fac8970a">
+    <name>ВремяОкончания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время окончания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="9b1fad73-4a0b-4b62-a85a-e0ccdea5d34a">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="cf7e30ee-0835-45fa-a80b-08b042212f1d">
+    <name>Автомобиль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автомобиль</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Автомобили</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>InformationRegister.ВыполненныеРаботы.Resource.Клиент</field>
+    </choiceParameterLinks>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="17d7ce15-7d35-49f6-9ac0-4659256c01b0">
+    <name>РабочееМесто</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рабочее место</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.РабочиеМеста</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="73bdb701-f089-4902-b4ee-695de9347b3c">
+    <name>ВремяНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:InformationRegister>

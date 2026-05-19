@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="688c783b-08d1-4e2d-8140-98018598bd9d">
+  <name>Настройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Сотрудники</content>
+  <content>Catalog.Материалы</content>
+  <content>Catalog.Работы</content>
+  <content>Catalog.РабочиеМеста</content>
+  <content>Catalog.СтатьиЗатрат</content>
+  <content>Document.ЗакупкаМатериалов</content>
+  <content>Document.НачислениеСдельнойОплаты</content>
+  <content>Document.ПрочиеРасходы</content>
+  <content>AccumulationRegister.ОстаткиМатериалов</content>
+  <content>AccumulationRegister.Расходы</content>
+</mdclass:Subsystem>

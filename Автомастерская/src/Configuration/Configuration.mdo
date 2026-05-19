@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="764c74ab-bcfb-4b64-ba99-f3563e7ce4ea">
+  <name>Автомастерская</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автомастерская</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="4aeeb8d1-6072-4c28-a566-a2d243ca9532"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="c8aa369c-f33d-4544-8f83-bb05a7bb9325"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="38a23476-3e56-4c6f-bfcb-546a3f860387"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="e7eef8e2-694b-4718-a64f-8e401f97b467"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="8885b809-24f1-46a3-8773-4f063117acfb"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="ea05f5e8-f62e-4228-8dce-c1c14134bf1c"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="fc562872-6d0d-49c7-bd09-adc9d0123c65"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <interfaceCompatibilityMode>Version8_5EnableTaxi</interfaceCompatibilityMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="82821b00-c17f-4922-9a3f-fd50a248dca6">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.ВыполнениеРабот</subsystems>
+  <subsystems>Subsystem.Запись</subsystems>
+  <subsystems>Subsystem.Настройки</subsystems>
+  <roles>Role.АдминистраторМастерской</roles>
+  <roles>Role.Руководитель</roles>
+  <roles>Role.Мастер</roles>
+  <roles>Role.ПолныеПрава</roles>
+  <catalogs>Catalog.Автомобили</catalogs>
+  <catalogs>Catalog.Клиенты</catalogs>
+  <catalogs>Catalog.Материалы</catalogs>
+  <catalogs>Catalog.Работы</catalogs>
+  <catalogs>Catalog.РабочиеМеста</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.СтатьиЗатрат</catalogs>
+  <documents>Document.ВыполнениеРабот</documents>
+  <documents>Document.ЗакупкаМатериалов</documents>
+  <documents>Document.Заявка</documents>
+  <documents>Document.НачислениеСдельнойОплаты</documents>
+  <documents>Document.ПрочиеРасходы</documents>
+  <enums>Enum.ДолжностиСотрудников</enums>
+  <enums>Enum.СтатусЗаявки</enums>
+  <informationRegisters>InformationRegister.ВыполненныеРаботы</informationRegisters>
+  <informationRegisters>InformationRegister.ЗапланированныеРаботы</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиМатериалов</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.Расходы</accumulationRegisters>
+</mdclass:Configuration>
